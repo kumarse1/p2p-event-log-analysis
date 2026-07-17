@@ -1,0 +1,31 @@
+activity,cases_with_rework,total_rework_events
+Record Service Entry Sheet,1379,49948.0
+Record Goods Receipt,4192,26833.0
+Record Invoice Receipt,4133,10591.0
+Clear Invoice,3134,6432.0
+Vendor creates invoice,2169,6330.0
+Change Quantity,972,1531.0
+Change Approval for Purchase Order,343,988.0
+Change Price,538,778.0
+Remove Payment Block,489,655.0
+Release Purchase Order,180,583.0
+Cancel Invoice Receipt,268,430.0
+Cancel Goods Receipt,84,258.0
+SRM: In Transfer to Execution Syst.,164,252.0
+Vendor creates debit memo,105,188.0
+SRM: Awaiting Approval,100,137.0
+SRM: Ordered,100,137.0
+SRM: Complete,100,137.0
+SRM: Created,100,137.0
+SRM: Document Completed,100,137.0
+Change Delivery Indicator,76,94.0
+SRM: Deleted,28,37.0
+Cancel Subsequent Invoice,11,12.0
+Delete Purchase Order Item,11,11.0
+Update Order Confirmation,7,9.0
+Block Purchase Order Item,6,6.0
+Change Storage Location,6,6.0
+Receive Order Confirmation,3,3.0
+Record Subsequent Invoice,2,3.0
+Reactivate Purchase Order Item,3,3.0
+Change Rejection Indicator,1,1.0
