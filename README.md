@@ -1,8 +1,3 @@
-# Purchase-to-Pay Event Log Analysis
-
-This project analyzes a real purchase-to-pay event log from the BPI Challenge 2019 dataset hosted by 4TU Research Data.
-
-The analysis uses Python, PM4Py, PostgreSQL, SQLAlchemy, pandas, and SQL.
 
 ## Project Goals
 
@@ -14,8 +9,8 @@ The project answers three questions:
 
 ## Dataset
 
-Dataset: BPI Challenge 2019  
-Source: 4TU Research Data
+**Dataset:** BPI Challenge 2019  
+**Source:** 4TU Research Data
 
 The original XES event log contains:
 
@@ -27,3 +22,7 @@ The case identifier was created by combining:
 
 ```text
 Purchasing Document + Item
+
+Example:
+
+2000000000-00001
